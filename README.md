@@ -1,3 +1,3 @@
 # Painel-Power-BI
 
-[!Tela](passarinho.png)]
+[!Tela](passarinho.png)
